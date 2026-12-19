@@ -10,7 +10,8 @@ on:
   workflow_dispatch:
 
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '0 15 * * 6'
+      timezone: 'Europe/Belgrade'
 
 jobs:
   playwright-tests:
